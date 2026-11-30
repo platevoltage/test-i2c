@@ -6,6 +6,8 @@ The GUI exports a file called `mySpeakerTune_48kHz_reg_uC.txt`, this file goes i
 
 This process will need to be ported over to the STM32 that i'm being told is part of the fingerprint sensor. This chip has access to the i2c bus, so it will be responsible for setting up the DSP chip. Whomever is doing this work should be able to gather which registers get written based on this code.
 
+If everything worked properly, you should hear sound output from the host computer when the audio device "Keyboard Audio" is selected. There should be no sound output before the DSP chip is configured over i2c.
+
 
 
 # MAX98390 + Raspberry Pi Pico (CM108B I²S)
