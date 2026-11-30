@@ -2,7 +2,7 @@
 
 This is a program for a Pi Pico that writes the necessary registers to the MAX98390 to make it work with the CMedia USB audio chip's i2s format, as well as write the data generated my the speaker tuning GUI. My testing setup required removing the series resistors on the i2c lines and soldering jumpers to the pads going to the level shifter so that the Pi Pico could take over the duties.
 
-The GUI exports a file called `mySpeakerTune_48kHz_reg_uC.txt`, this file goes in the root of the project. Once you hit build, a python script runs and creates a file called `dsm_param.h` with the register data. This all gets written to the DSP chip over i2c.
+The GUI exports a file called `mySpeakerTune_48kHz_reg_uC.txt`, this file goes in the root of the project. Once you hit build, a python script runs and creates a file called `dsm_param.h` with the register data. This all gets written to the DSP chip over i2c. I recommend deleting the `dsm_param.h` to make sure it generates properly. If the file generated is only about 15 lines long, the config file wasn't picked up.
 
 This process will need to be ported over to the STM32 that i'm being told is part of the fingerprint sensor. This chip has access to the i2c bus, so it will be responsible for setting up the DSP chip. Whomever is doing this work should be able to gather which registers get written based on this code.
 
