@@ -4,7 +4,7 @@ This is a program for a Pi Pico that writes the necessary registers to the MAX98
 
 The GUI exports a file called `mySpeakerTune_48kHz_reg_uC.txt`, this file goes in the root of the project. Once you hit build, a python script runs and creates a file called `dsm_param.h` with the register data. This all gets written to the DSP chip over i2c.
 
-This process will need to be ported over to the STM32 that i'm being told is part of the fingerprint sensor. This chip as access to the i2c bus, so it will be responsible for setting up the DSP chip. Whomever is doing this work should be able to gather which registers get written based on this code.
+This process will need to be ported over to the STM32 that i'm being told is part of the fingerprint sensor. This chip has access to the i2c bus, so it will be responsible for setting up the DSP chip. Whomever is doing this work should be able to gather which registers get written based on this code.
 
 
 
